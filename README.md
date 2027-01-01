@@ -3,13 +3,6 @@
 I build customer-centric products. I scaled [Zazzani AI](https://zazzani.co.uk) , an AI assistant for founders building high-growth tech companies, to 3k+ users, including Y Combinator–backed founders.
 
 
-##  Get in Touch
-
--  [Personal Website](https://abdullahifahm.com/contact)
-
-
----
-
 
 
 <!--
